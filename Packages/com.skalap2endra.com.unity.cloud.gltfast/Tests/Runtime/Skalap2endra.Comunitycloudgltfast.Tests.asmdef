@@ -1,0 +1,11 @@
+{
+    "name": "Skalap2endra.Comunitycloudgltfast.Tests",
+    "references": [
+        "Skalap2endra.Comunitycloudgltfast"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}

@@ -1,0 +1,14 @@
+{
+    "name": "Skalap2endra.Comunitycloudgltfast.Editor.Tests",
+    "references": [
+        "Skalap2endra.Comunitycloudgltfast.Editor",
+        "Skalap2endra.Comunitycloudgltfast"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}
